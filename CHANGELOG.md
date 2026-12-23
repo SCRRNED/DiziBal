@@ -1,3 +1,10 @@
+## 1.0.1
+
+- Üstteki ince kırmızı yükleme çubuğu kaldırıldı; sayfa geçişleri artık daha temiz görünür.
+- Açılış hızlandı: alan adı (DNS) önceden çözülür, WebView ayarları hız için sadeleştirildi.
+- Gereksiz form verisi ve konum izni sorguları kapatıldı; sayfa kodlaması UTF-8 sabitlendi.
+- APK imzası ve telefon/tablet uyumu doğrulandı.
+
 ## 1.0.0
 
 - DiziBal ilk yayın: dizibal.org sitesini telefonda hızlı ve sade bir arayüzle gösterir.

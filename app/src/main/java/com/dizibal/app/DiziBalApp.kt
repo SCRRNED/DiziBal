@@ -8,6 +8,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
+import java.net.InetAddress
 
 class DiziBalApp : Application() {
 
@@ -35,6 +36,14 @@ class DiziBalApp : Application() {
         // Preload the script and parse downloaded filter lists off the main thread.
         appScope.launch {
             if (adsJs.isEmpty()) adsJs = readAsset("js/ads.js")
+        }
+        // Warm the DNS cache before the WebView asks for the first request.
+        appScope.launch {
+            try {
+                InetAddress.getAllByName("dizibal.org")
+            } catch (_: Throwable) {
+                // Offline or DNS failure: the normal error screen handles it.
+            }
         }
         appScope.launch { filters.loadAll(adBlocker) }
     }

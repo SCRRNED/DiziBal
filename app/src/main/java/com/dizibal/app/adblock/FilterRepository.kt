@@ -190,7 +190,7 @@ class FilterRepository(private val context: Context) {
             connectTimeout = 15_000
             readTimeout = 30_000
             instanceFollowRedirects = true
-            setRequestProperty("User-Agent", "DiziBal/1.0 (Android WebView app)")
+            setRequestProperty("User-Agent", "DiziBal/1.0.1 (Android WebView app)")
             setRequestProperty("Accept", "text/plain,*/*")
         }
         try {

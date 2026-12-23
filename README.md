@@ -10,12 +10,12 @@ Yalnızca telefon ve tablet içindir. Android TV desteği yoktur.
 
 ## ⬇️ APK İndir
 
-### [➡️ DiziBal 1.0.0 APK'yı indir (266 KB)](https://github.com/SCRRNED/DiziBal/releases/download/v1.0.0/DiziBal-1.0.0.apk)
+### [➡️ DiziBal 1.0.1 APK'yı indir (266 KB)](https://github.com/SCRRNED/DiziBal/releases/download/v1.0.1/DiziBal-1.0.1.apk)
 
 Doğrudan indirme bağlantısı:
 
 ```
-https://github.com/SCRRNED/DiziBal/releases/download/v1.0.0/DiziBal-1.0.0.apk
+https://github.com/SCRRNED/DiziBal/releases/download/v1.0.1/DiziBal-1.0.1.apk
 ```
 
 - [Tüm sürümler](https://github.com/SCRRNED/DiziBal/releases)
@@ -25,10 +25,10 @@ https://github.com/SCRRNED/DiziBal/releases/download/v1.0.0/DiziBal-1.0.0.apk
 | | |
 |---|---|
 | Paket adı | `com.dizibal.app` |
-| Sürüm | 1.0.0 (versionCode 1) |
+| Sürüm | 1.0.1 (versionCode 2) |
 | Boyut | 266 KB |
 | Android | 7.0 ve üzeri (minSdk 24, targetSdk 35) |
-| SHA-256 | `f51f635c969eb7d6ff73ac05d4968ba1271af69c0e4fd6c0a12e3b28096fa467` |
+| SHA-256 | `c95453f3acda9b213335e732e2ca758531ce94c94f68a5776aa7214509974606` |
 
 ## Kurulum
 
@@ -39,7 +39,7 @@ https://github.com/SCRRNED/DiziBal/releases/download/v1.0.0/DiziBal-1.0.0.apk
 ADB ile kurulum:
 
 ```sh
-adb install -r DiziBal-1.0.0.apk
+adb install -r DiziBal-1.0.1.apk
 ```
 
 ## Özellikler

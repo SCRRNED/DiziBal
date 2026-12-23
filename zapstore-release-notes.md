@@ -1,3 +1,11 @@
+## 1.0.1
+
+- Removed the thin red loading bar at the top; page changes look cleaner.
+- Faster startup: DNS is resolved early and WebView settings are trimmed for speed.
+- Disabled unused form saving and geolocation lookups; page encoding is fixed to UTF-8.
+- The app interface is Turkish only.
+- For phones and tablets only.
+
 ## 1.0.0
 
 - First release: shows dizibal.org on Android phones in a fast, clean wrapper.
