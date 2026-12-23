@@ -6,12 +6,17 @@ import android.webkit.PermissionRequest
 import android.webkit.WebChromeClient
 import android.webkit.WebView
 
-/** WebChromeClient for HTML5 fullscreen video and popup blocking. */
+/** WebChromeClient for progress, HTML5 fullscreen video and popup blocking. */
 class DiziWebChromeClient(private val listener: Listener) : WebChromeClient() {
 
     interface Listener {
+        fun onProgressChanged(progress: Int)
         fun onShowFullscreen(view: View, callback: CustomViewCallback)
         fun onHideFullscreen()
+    }
+
+    override fun onProgressChanged(view: WebView, newProgress: Int) {
+        listener.onProgressChanged(newProgress)
     }
 
     override fun onShowCustomView(view: View, callback: CustomViewCallback) {

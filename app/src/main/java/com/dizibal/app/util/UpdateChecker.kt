@@ -11,7 +11,7 @@ import java.net.URL
  * Optional in-app update notice.
  *
  * Disabled while BuildConfig.UPDATE_URL is empty. Set a JSON endpoint with
- * {"versionCode": 2, "versionName": "1.0.1", "url": "https://..."} in app/build.gradle.kts
+ * {"versionCode": 3, "versionName": "1.0.2", "url": "https://..."} in app/build.gradle.kts
  * to enable it. Failure is silent and never blocks app start.
  */
 object UpdateChecker {

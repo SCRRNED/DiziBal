@@ -1,3 +1,11 @@
+## 1.0.2
+
+- Restored the thin red loading bar at the top.
+- Kept the faster startup: DNS is resolved early and WebView settings are trimmed for speed.
+- App launch and site launch are fast; the red bar shows progress while a page loads.
+- The app interface is Turkish only.
+- For phones and tablets only.
+
 ## 1.0.1
 
 - Removed the thin red loading bar at the top; page changes look cleaner.

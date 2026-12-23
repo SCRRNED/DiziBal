@@ -22,6 +22,7 @@ import android.webkit.WebSettings
 import android.webkit.WebView
 import android.widget.FrameLayout
 import android.widget.LinearLayout
+import android.widget.ProgressBar
 import android.widget.TextView
 import android.widget.Toast
 import androidx.core.view.ViewCompat
@@ -50,6 +51,7 @@ class MainActivity : Activity(), DiziWebViewClient.Listener, DiziWebChromeClient
     private lateinit var root: FrameLayout
     private lateinit var webContainer: FrameLayout
     private lateinit var fullscreenContainer: FrameLayout
+    private lateinit var progress: ProgressBar
     private lateinit var errorView: LinearLayout
     private lateinit var errorMessage: TextView
     private lateinit var webView: WebView
@@ -93,6 +95,7 @@ class MainActivity : Activity(), DiziWebViewClient.Listener, DiziWebChromeClient
         root = findViewById(R.id.root)
         webContainer = findViewById(R.id.webContainer)
         fullscreenContainer = findViewById(R.id.fullscreenContainer)
+        progress = findViewById(R.id.progress)
         errorView = findViewById(R.id.errorView)
         errorMessage = findViewById(R.id.errorMessage)
 
@@ -265,6 +268,10 @@ class MainActivity : Activity(), DiziWebViewClient.Listener, DiziWebChromeClient
     override fun onPageStarted(url: String) {
         currentUrl = url
         hideError()
+        if (progress.visibility != View.VISIBLE && customView == null) {
+            progress.visibility = View.VISIBLE
+            progress.progress = 0
+        }
         if (isSiteUrl(url)) {
             prefs.lastUrl = url
         }
@@ -292,6 +299,7 @@ class MainActivity : Activity(), DiziWebViewClient.Listener, DiziWebChromeClient
 
     override fun onPageFinished(url: String) {
         currentUrl = url
+        progress.visibility = View.GONE
         if (isSiteUrl(url)) prefs.lastUrl = url
         recordVisited(url)
         injectScripts()
@@ -299,6 +307,7 @@ class MainActivity : Activity(), DiziWebViewClient.Listener, DiziWebChromeClient
 
     override fun onPageError(url: String, description: String) {
         failedUrl = url.ifBlank { currentUrl }
+        progress.visibility = View.GONE
         val offline = isOffline()
         errorMessage.text = getString(if (offline) R.string.error_offline else R.string.error_generic)
         errorView.visibility = View.VISIBLE
@@ -388,7 +397,18 @@ class MainActivity : Activity(), DiziWebViewClient.Listener, DiziWebChromeClient
         }
     }
 
-    // ---------- Fullscreen ----------
+    // ---------- Progress / fullscreen ----------
+
+    override fun onProgressChanged(progressValue: Int) {
+        if (customView != null) return
+        if (progressValue >= 100) {
+            progress.progress = 100
+            progress.visibility = View.GONE
+        } else {
+            progress.visibility = View.VISIBLE
+            progress.progress = progressValue
+        }
+    }
 
     override fun onShowFullscreen(view: View, callback: WebChromeClient.CustomViewCallback) {
         if (customView != null) {
@@ -406,6 +426,7 @@ class MainActivity : Activity(), DiziWebViewClient.Listener, DiziWebChromeClient
             )
         )
         fullscreenContainer.visibility = View.VISIBLE
+        progress.visibility = View.GONE
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         root.setPadding(0, 0, 0, 0)
         applyImmersiveMode()

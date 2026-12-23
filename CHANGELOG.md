@@ -1,3 +1,9 @@
+## 1.0.2
+
+- Üstteki ince kırmızı yükleme çubuğu geri getirildi.
+- Açılış hızlandırması korundu: alan adı (DNS) önceden çözülür, WebView ayarları hız için sadeleştirildi.
+- Uygulama açılışı ve site açılışı hızlıdır; kırmızı çubuk sayfa yüklenirken ilerlemeyi gösterir.
+
 ## 1.0.1
 
 - Üstteki ince kırmızı yükleme çubuğu kaldırıldı; sayfa geçişleri artık daha temiz görünür.
