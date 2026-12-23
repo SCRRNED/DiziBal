@@ -1,0 +1,133 @@
+! DiziBal seed blocklist (hosts format)
+! Always loaded. Used when downloaded filter lists are missing or incomplete.
+! Curated list of well-known ad, popunder, redirect and tracking networks.
+
+# Monetag and related popunder / tag networks
+127.0.0.1 llvpn.com
+127.0.0.1 monetag.com
+127.0.0.1 monetag.org
+127.0.0.1 monetagpro.com
+127.0.0.1 onclkds.com
+127.0.0.1 popads.net
+127.0.0.1 popcash.net
+127.0.0.1 popmyads.com
+127.0.0.1 popunder.pro
+127.0.0.1 popunder.net
+127.0.0.1 pop5s.com
+127.0.0.1 popcpv.com
+127.0.0.1 popkill.com
+127.0.0.1 poprevive.com
+127.0.0.1 poproutine.com
+127.0.0.1 propellersads.com
+127.0.0.1 propellerads.com
+127.0.0.1 propellerclick.com
+
+# Adsterra and similar display / popunder networks
+127.0.0.1 adsterra.com
+127.0.0.1 adsterranet.com
+127.0.0.1 highperformanceformat.com
+127.0.0.1 hilltopads.net
+127.0.0.1 hilltopads.com
+127.0.0.1 juicyads.com
+127.0.0.1 juicysads.com
+127.0.0.1 exoclick.com
+127.0.0.1 exoclick.net
+127.0.0.1 exosrv.com
+127.0.0.1 exdynsrv.com
+127.0.0.1 trafficjunky.net
+127.0.0.1 trafficstars.com
+127.0.0.1 clickadu.com
+127.0.0.1 adcash.com
+127.0.0.1 bidvertiser.com
+127.0.0.1 ad-maven.com
+127.0.0.1 galaksion.com
+127.0.0.1 kadam.net
+127.0.0.1 mgs.zone
+127.0.0.1 adskeeper.com
+127.0.0.1 yllix.com
+127.0.0.1 yllix.net
+127.0.0.1 yllix.biz
+127.0.0.1 clickaine.com
+127.0.0.1 clicktripz.com
+127.0.0.1 adsupply.com
+127.0.0.1 adsupplyads.com
+127.0.0.1 adnium.com
+127.0.0.1 adk2.com
+127.0.0.1 adfly.com
+127.0.0.1 bidtraffic.com
+127.0.0.1 trafficfactory.biz
+127.0.0.1 adtng.com
+127.0.0.1 revoked.adtng.com
+127.0.0.1 shareadspace.com
+127.0.0.1 steepto.com
+127.0.0.1 sunnyads.com
+127.0.0.1 terraclicks.com
+127.0.0.1 trqk.io
+127.0.0.1 fatline.io
+127.0.0.1 cdn1.fatline.io
+
+# Google advertising and measurement
+127.0.0.1 googlesyndication.com
+127.0.0.1 pagead2.googlesyndication.com
+127.0.0.1 doubleclick.net
+127.0.0.1 googleadservices.com
+127.0.0.1 googletagservices.com
+127.0.0.1 googletagmanager.com
+127.0.0.1 google-analytics.com
+127.0.0.1 analytics.google.com
+127.0.0.1 adservice.google.com
+127.0.0.1 2mdn.net
+127.0.0.1 adsafeprotected.com
+
+# Programmatic / SSP ad exchanges
+127.0.0.1 adnxs.com
+127.0.0.1 pubmatic.com
+127.0.0.1 rubiconproject.com
+127.0.0.1 criteo.com
+127.0.0.1 criteo.net
+127.0.0.1 amazon-adsystem.com
+127.0.0.1 adform.net
+127.0.0.1 adsrvr.org
+127.0.0.1 smartadserver.com
+127.0.0.1 flashtalking.com
+127.0.0.1 serving-sys.com
+127.0.0.1 moatads.com
+127.0.0.1 spotxchange.com
+127.0.0.1 springserve.com
+127.0.0.1 teads.tv
+127.0.0.1 connatix.com
+
+# Native ad and content recommendation widgets
+127.0.0.1 taboola.com
+127.0.0.1 outbrain.com
+127.0.0.1 mgid.com
+127.0.0.1 revcontent.com
+127.0.0.1 zergnet.com
+127.0.0.1 adhigh.net
+127.0.0.1 adlure.net
+127.0.0.1 adspyglass.com
+
+# Trackers, push notifications, analytics
+127.0.0.1 scorecardresearch.com
+127.0.0.1 quantserve.com
+127.0.0.1 hotjar.com
+127.0.0.1 static.hotjar.com
+127.0.0.1 script.hotjar.com
+127.0.0.1 clarity.ms
+127.0.0.1 connect.facebook.net
+127.0.0.1 mc.yandex.ru
+127.0.0.1 top-fwz1.mail.ru
+127.0.0.1 counter.yadro.ru
+127.0.0.1 onesignal.com
+127.0.0.1 pushengage.com
+127.0.0.1 notix.io
+127.0.0.1 sendpulse.com
+127.0.0.1 pushnami.com
+127.0.0.1 pushame.com
+127.0.0.1 dtscout.com
+127.0.0.1 lkqd.net
+127.0.0.1 pemsrv.com
+127.0.0.1 a.pemsrv.com
+127.0.0.1 realsrv.com
+127.0.0.1 adsco.re
+127.0.0.1 snaptr.com

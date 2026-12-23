@@ -1,0 +1,23 @@
+repository: https://github.com/SCRRNED/DiziBal
+name: DiziBal
+summary: Fast, ad-free viewer for dizibal.org on Android phones. Turkish interface only.
+description: |
+  DiziBal is a lightweight wrapper for dizibal.org on Android phones and tablets.
+  It opens the site directly, with no launch ads, sign-up screens or waiting pages.
+
+  The app interface is Turkish only.
+
+  - Ad blocking is on by default; known ad and tracker domains are blocked.
+  - The site's ad overlay is skipped and the page player opens in fullscreen.
+  - Popups and external links are blocked; external links need your approval.
+  - A clear error screen with a Retry button appears when the connection drops.
+  - If the WebView crashes, the page reloads automatically.
+  - The Back button returns to the previous page.
+  - Filter lists can be updated and the cache cleared from the menu.
+
+  For Android phones and tablets only. Android TV is not supported.
+license: MIT
+tags: [movies, series, streaming, video, adblock]
+icon: ./DiziBal-icon.png
+release_notes: ./zapstore-release-notes.md
+website: https://scrrned.github.io/DiziBal/
