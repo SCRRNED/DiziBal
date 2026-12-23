@@ -1,42 +1,46 @@
 # DiziBal
 
-DiziBal, `https://dizibal.org/` sitesini Android telefon ve tabletlerde gösteren hafif bir
-Kotlin uygulamasıdır. Basit bir WebView sarmalayıcısı değildir: istek filtreleme ve
-popup/yönlendirme kontrolü içerir. Android TV desteği kapsam dışıdır.
+**DiziBal**, `dizibal.org` sitesini Android telefon ve tabletlerde hızlı, sade ve reklamsız bir
+deneyimle açan açık kaynak bir uygulamadır. Açılış reklamı, üyelik ekranı veya bekleme ekranı
+yoktur; site doğrudan açılır.
 
-- Paket adı: `com.dizibal.app`
-- Sürüm: `1.0.0` (versionCode 1)
-- Min SDK: 24 (Android 7.0)
-- Target SDK: 35
-- Uygulama boyutu: release APK ≈ 266 KB, debug APK ≈ 5.6 MB
+Basit bir tarayıcı sarmalayıcısı değildir: reklam ve izleyici alan adlarını engeller, reklam
+katmanını atlar, popup ve dış bağlantıları kontrol eder, sayfa oynatıcısını tam ekranda açar.
+Yalnızca telefon ve tablet içindir. Android TV desteği yoktur.
 
-## İndir
+## ⬇️ APK İndir
 
-- [En son APK (v1.0.0, DiziBal-1.0.0.apk)](https://github.com/SCRRNED/DiziBal/releases/download/v1.0.0/DiziBal-1.0.0.apk)
+### [➡️ DiziBal 1.0.0 APK'yı indir (266 KB)](https://github.com/SCRRNED/DiziBal/releases/download/v1.0.0/DiziBal-1.0.0.apk)
+
+Doğrudan indirme bağlantısı:
+
+```
+https://github.com/SCRRNED/DiziBal/releases/download/v1.0.0/DiziBal-1.0.0.apk
+```
+
 - [Tüm sürümler](https://github.com/SCRRNED/DiziBal/releases)
-- [Zapstore](https://zapstore.dev) üzerinden de kurabilirsiniz.
+- [Zapstore mağaza sayfası](https://zapstore.dev/apps/com.dizibal.app)
 - [Uygulama sayfası](https://scrrned.github.io/DiziBal/)
 
-Sürüm: 1.0.0 (versionCode 1)  
-SHA-256: `f51f635c969eb7d6ff73ac05d4968ba1271af69c0e4fd6c0a12e3b28096fa467`
-
-## APK dosyaları
-
-| Dosya | Açıklama |
+| | |
 |---|---|
-| `output/DiziBal-release.apk` | İmzalı release APK (telefon + tablet) |
-| `output/DiziBal-debug.apk` | Debug APK (WebView debug açık) |
-
-Yalnızca telefon ve tablet içindir; TV bileşenleri (Leanback, banner, kumanda motoru,
-native oynatıcı) kaldırılmıştır.
+| Paket adı | `com.dizibal.app` |
+| Sürüm | 1.0.0 (versionCode 1) |
+| Boyut | 266 KB |
+| Android | 7.0 ve üzeri (minSdk 24, targetSdk 35) |
+| SHA-256 | `f51f635c969eb7d6ff73ac05d4968ba1271af69c0e4fd6c0a12e3b28096fa467` |
 
 ## Kurulum
 
-### Telefon / tablet
+1. Yukarıdaki APK bağlantısına dokunun ve dosyayı indirin.
+2. İndirilen dosyayı açın; sorulursa "Bilinmeyen kaynaklara izin ver" seçeneğini açın.
+3. **Kur**'a dokunun ve uygulamayı açın.
+
+ADB ile kurulum:
+
 ```sh
-adb install -r output/DiziBal-release.apk
+adb install -r DiziBal-1.0.0.apk
 ```
-Veya APK dosyasını cihaza kopyalayıp dosya yöneticisinden açın ("Bilinmeyen kaynaklara izin ver" gerekebilir).
 
 ## Özellikler
 
